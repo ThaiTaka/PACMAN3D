@@ -12,6 +12,7 @@
 
 using UnityEngine;
 using System.Collections;
+using UnityEngine.SceneManagement;
 
 #endregion // Namespaces
 
@@ -81,7 +82,7 @@ public class GA_FREE_Demo00 : MonoBehaviour
 		yield return new WaitForSeconds(Delay/2);
 
 		// Load next demo scene
-		Application.LoadLevel("GA FREE - Demo01 (960x600px)");
+		SceneManager.LoadScene("GA FREE - Demo01 (960x600px)");
 	}
 	
 	#endregion // Delay
